@@ -14,7 +14,7 @@ library(tibble)
 
 Sys.setenv(TZ = "Europe/Berlin")
 
-get_db_path <- function() {
+db_path <- function() {
 
   possible_paths <- c(
     "data/GoldenDeliciousDB.db",
