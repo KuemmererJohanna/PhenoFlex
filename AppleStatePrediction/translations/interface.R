@@ -165,7 +165,7 @@ interface_text <- list(
   ),
   
   days_ago = list(
-    de = "-%s Tagen",
+    de = "-%s Tage",
     en = "-%s days",
     it = "-%s giorni"
   ),
@@ -177,7 +177,7 @@ interface_text <- list(
   ),
   
   in_days = list(
-    de = "+%s Tagen",
+    de = "+%s Tage",
     en = "+%s days",
     it = "+%s giorni"
   ),
