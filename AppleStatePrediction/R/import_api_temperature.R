@@ -14,7 +14,7 @@ library(tibble)
 
 Sys.setenv(TZ = "Europe/Berlin")
 
-db_path <- "AppleStatePrediction/data/GoldenDeliciousDB.db"
+db_path <- "data/GoldenDeliciousDB.db"
 
 api_url <- paste0(
   "https://geoservices.buergernetz.bz.it",
