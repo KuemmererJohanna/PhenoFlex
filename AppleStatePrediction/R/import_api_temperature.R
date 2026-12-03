@@ -14,7 +14,24 @@ library(tibble)
 
 Sys.setenv(TZ = "Europe/Berlin")
 
-db_path <- "data/GoldenDeliciousDB.db"
+get_db_path <- function() {
+
+  possible_paths <- c(
+    "data/GoldenDeliciousDB.db",
+    "AppleStatePrediction/data/GoldenDeliciousDB.db"
+  )
+
+  existing_paths <- possible_paths[file.exists(possible_paths)]
+
+  if (length(existing_paths) == 0) {
+    stop(
+      "SQLite database not found. Checked: ",
+      paste(possible_paths, collapse = " and ")
+    )
+  }
+
+  existing_paths[1]
+}
 
 api_url <- paste0(
   "https://geoservices.buergernetz.bz.it",
