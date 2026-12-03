@@ -41,12 +41,14 @@ jobs:
             libxml2-dev
 
       
+      
       - name: Install R packages
         run: |
           install.packages(
             c(
               "DBI",
               "RSQLite",
+              "curl",
               "httr",
               "jsonlite",
               "dplyr",
@@ -58,6 +60,7 @@ jobs:
           required_packages <- c(
             "DBI",
             "RSQLite",
+            "curl",
             "httr",
             "jsonlite",
             "dplyr",
@@ -65,7 +68,12 @@ jobs:
           )
 
           missing_packages <- required_packages[
-            !vapply(required_packages, requireNamespace, logical(1), quietly = TRUE)
+            !vapply(
+              required_packages,
+              requireNamespace,
+              logical(1),
+              quietly = TRUE
+            )
           ]
 
           if (length(missing_packages) > 0) {
@@ -75,6 +83,7 @@ jobs:
             )
           }
         shell: Rscript {0}
+
 
 
       - name: Update temperature database
