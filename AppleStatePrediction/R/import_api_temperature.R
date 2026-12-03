@@ -419,7 +419,7 @@ run_daily_temperature_update <- function() {
 
   } else {
 
-    date_from <- last_date - overlap_days
+    date_from <- last_date - 100
 
     message(
       "Latest imported date: ",
