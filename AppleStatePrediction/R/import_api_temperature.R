@@ -390,6 +390,7 @@ import_api_temperature <- function(
 # Daily automated update
 # --------------------------------------------------
 
+
 run_daily_temperature_update <- function() {
 
   message("----------------------------------------")
@@ -419,7 +420,7 @@ run_daily_temperature_update <- function() {
 
   } else {
 
-    date_from <- last_date - 100
+    date_from <- last_date
 
     message(
       "Latest imported date: ",
@@ -451,6 +452,7 @@ run_daily_temperature_update <- function() {
 
   invisible(NULL)
 }
+
 
 
 # --------------------------------------------------
