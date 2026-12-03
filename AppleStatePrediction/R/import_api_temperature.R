@@ -14,7 +14,26 @@ library(tibble)
 
 Sys.setenv(TZ = "Europe/Berlin")
 
-db_path <- "AppleStatePrediction/data/GoldenDeliciousDB.db"
+# ---------------------------------------------------------
+# DATABASE PATH
+# ---------------------------------------------------------
+
+db_path <- if (
+  file.exists("data/GoldenDeliciousDB.db")
+) {
+  "data/GoldenDeliciousDB.db"
+
+} else if (
+  file.exists("AppleStatePrediction/data/GoldenDeliciousDB.db")
+) {
+  "AppleStatePrediction/data/GoldenDeliciousDB.db"
+
+} else {
+  stop(
+    "SQLite database not found. Working directory: ",
+    getwd()
+  )
+}
 
 
 api_url <- paste0(
