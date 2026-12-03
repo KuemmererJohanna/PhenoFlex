@@ -31,6 +31,7 @@ jobs:
         with:
           r-version: "release"
 
+      
       - name: Install R packages
         run: |
           install.packages(
@@ -44,7 +45,28 @@ jobs:
             ),
             repos = "https://cloud.r-project.org"
           )
+
+          required_packages <- c(
+            "DBI",
+            "RSQLite",
+            "httr",
+            "jsonlite",
+            "dplyr",
+            "tibble"
+          )
+
+          missing_packages <- required_packages[
+            !vapply(required_packages, requireNamespace, logical(1), quietly = TRUE)
+          ]
+
+          if (length(missing_packages) > 0) {
+            stop(
+              "Packages could not be installed: ",
+              paste(missing_packages, collapse = ", ")
+            )
+          }
         shell: Rscript {0}
+
 
       - name: Update temperature database
         env:
