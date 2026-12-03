@@ -165,9 +165,9 @@ interface_text <- list(
   ),
   
   days_ago = list(
-    de = "-%s Tage",
-    en = "-%s days",
-    it = "-%s giorni"
+    de = "vor %s Tagen",
+    en = "%s days ago",
+    it = "%s giorni fa"
   ),
   
   today = list(
@@ -177,9 +177,9 @@ interface_text <- list(
   ),
   
   in_days = list(
-    de = "+%s Tage",
-    en = "+%s days",
-    it = "+%s giorni"
+    de = "in %s Tagen",
+    en = "in %s days",
+    it = "in %s giorni"
   ),
   
   # Phenological stages
