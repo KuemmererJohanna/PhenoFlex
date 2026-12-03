@@ -238,7 +238,7 @@ interface_text <- list(
   ),
   
   table_phenological_stage = list(
-    de = "Phänologische Entwicklungsphase",
+    de = "Phänologisches Stadium",
     en = "Phenological stage",
     it = "Stadio fenologico"
   ),
