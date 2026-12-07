@@ -160,6 +160,7 @@ body {
 .chart-container {
   width: 90%;
   margin: 0 auto;
+  min-width: 0;
 }
 
 .chart-container h4 {
@@ -279,7 +280,7 @@ body {
     flex-direction: column;
     width: 100%;
     padding: 15px;
-    gap: 40px;
+    gap: 5px;
     box-sizing: border-box;
   }
 
@@ -307,7 +308,8 @@ body {
   /* Diagram keeps its own space */
   .chart-box {
     width: 100%;
-    height: 100px;
+    height: 350px;
+    min-height: 350px;
     box-sizing: border-box;
   }
 
@@ -348,6 +350,7 @@ body {
 
   .chart-box {
     height: 350px;
+    min-height: 350px;
   }
 
   .slider-container {
