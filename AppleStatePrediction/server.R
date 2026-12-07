@@ -27,6 +27,10 @@ server <- function(input, output, session) {
     get_text("temperature_header", current_language())
   })
   
+  output$full_bloom_header <- renderText({
+    get_text("full_bloom_header", current_language())
+  })
+  
   output$percentiles_header <- renderText({
     get_text("percentiles_header", current_language())
   })
@@ -73,8 +77,26 @@ server <- function(input, output, session) {
   )
   
   register_info_button(
+    id = "info_dataselect",
+    key = "dataselecter",
+    input = input,
+    output = output,
+    current_language = current_language,
+    session = session
+  )
+  
+  register_info_button(
     id = "info_phenological_stages",
     key = "phenological_stages",
+    input = input,
+    output = output,
+    current_language = current_language,
+    session = session
+  )
+  
+  register_info_button(
+    id = "info_bloom_date",
+    key = "full_bloom",
     input = input,
     output = output,
     current_language = current_language,

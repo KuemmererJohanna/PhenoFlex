@@ -7,21 +7,27 @@ interface_text <- list(
   ),
   
   data_header = list(
-    de = "Daten",
-    en = "Data",
-    it = "Dati"
+    de = "Prognose phänologischer Stadien",
+    en = "Forecasting of phenological stages",
+    it = "Previsione delle fasi fenologiche"
   ),
   
   temperature_header = list(
-    de = "Temperatur / Phänologie",
-    en = "Temperature / Phenology",
-    it = "Temperatura / Fenologia"
+    de = "Temperaturdiagramm",
+    en = "Temperature chart",
+    it = "Diagramma delle temperatura"
   ),
   
   percentiles_header = list(
     de = "Vorhersageintervall (Perzentile)",
     en = "Prediction interval (percentiles)",
     it = "Intervallo di previsione (percentili)"
+  ),
+  
+  full_bloom_header = list(
+    de = "Vollblüte Prognose",
+    en = "Full Bloom prediction",
+    it = "Previsione della piena fioritura"
   ),
   
   confidence_interval = list(

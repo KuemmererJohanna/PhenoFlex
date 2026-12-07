@@ -99,15 +99,11 @@ ui <- page_fillable(
             class = "btn btn-outline-secondary",
             title = "Refresh data"
           ),
-          
-          # Interpolate data set
-          actionButton(
-            inputId = "btn_next",
-            label = NULL,
-            icon = icon("star-half-stroke"),
-            class = "btn btn-outline-secondary",
-            title = "Next"
-          )
+        ),
+        
+        div(
+          style = "display: flex; align-items: center; gap: 6px; align-self: center; margin-top: 15px;",
+          info_button("info_dataselect")
         )
       ),
       
@@ -125,6 +121,49 @@ ui <- page_fillable(
         div(
           class = "table-placeholder",
           tableOutput("subsequent_stages_table")
+        )
+      ),
+      
+      # bloom date prediction interval
+      div(
+        class = "full-bloom-container",
+        
+        div(
+          class = "full-bloom-header",
+          
+          h4(textOutput("full_bloom_header", inline = TRUE)),
+          info_button("info_bloom_date")
+        ),
+
+        div(
+          class = "date-range-container",
+          
+          div(
+            class = "range-date",
+            span(
+              class = "range-date-label",
+              textOutput("confidence_interval_label", inline = TRUE)
+            ),
+            textOutput("output_confidence_range")
+          ),
+          
+          div(
+            class = "range-date",
+            span(
+              class = "range-date-label",
+              textOutput("confidence_interval_between", inline = TRUE)
+            ),
+            textOutput("bloom_early_date", inline = TRUE)
+          ),
+          
+          div(
+            class = "range-date",
+            span(
+              class = "range-date-label",
+              textOutput("confidence_interval_and", inline = TRUE)
+            ),
+            textOutput("bloom_late_date", inline = TRUE)
+          )
         )
       )
     ),
@@ -178,40 +217,6 @@ ui <- page_fillable(
           value = c(25, 75),
           step = 1,
           width = "100%"
-        ),
-        
-        # bloom date prediction interval
-        div(
-          class = "date-range-container",
-          
-          div(
-            class = "range-date",
-            span(
-              class = "range-date-label",
-              textOutput("confidence_interval_label", inline = TRUE)
-            ),
-            textOutput("output_confidence_range")
-          ),
-          
-          div(
-            class = "range-date",
-            
-            span(
-              class = "range-date-label",
-              textOutput("confidence_interval_between", inline = TRUE)
-            ),
-            textOutput("bloom_early_date", inline = TRUE)
-          ),
-          
-          div(
-            class = "range-date",
-            
-            span(
-              class = "range-date-label",
-              textOutput("confidence_interval_and", inline = TRUE)
-            ),
-            textOutput("bloom_late_date", inline = TRUE)
-          )
         )
       ),
     )
