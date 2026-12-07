@@ -181,37 +181,32 @@ server <- function(input, output, session) {
   observeEvent(input$btn_previous, {
     
     showNotification(
-      "Refreshing air-temperature data...",
+      "Temperature data are being updated...",
       type = "message",
-      duration = NULL,
-      id = "temperature_refresh"
+      duration = NULL
     )
     
     tryCatch({
       
-      import_api_temperature()
-      
-      removeNotification("temperature_refresh")
+      run_daily_temperature_update()
       
       showNotification(
-        "Air-temperature data refresh completed.",
+        "Temperature data successfully updated!",
         type = "message",
         duration = 5
       )
       
     }, error = function(e) {
       
-      removeNotification("temperature_refresh")
-      
       showNotification(
-        paste("Data refresh failed:", conditionMessage(e)),
+        paste("Error updating temperature data:", e$message),
         type = "error",
         duration = NULL
       )
       
     })
     
-  }, ignoreInit = TRUE)
+  })
   
   
   

@@ -13,6 +13,7 @@ library(bslib)
 source("translations/helpers.R")
 source("translations/explanations.R")
 source("translations/interface.R")
+source("R/import_api_temperature.R")
 
 
 
