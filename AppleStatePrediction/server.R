@@ -11,8 +11,6 @@ source("R/bloomPrediction.R")
 source("R/subsequentStages.R")
 
 
-
-
 server <- function(input, output, session) {
   
   output$app_title <- renderText({
