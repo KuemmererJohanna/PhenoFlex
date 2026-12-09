@@ -1,3 +1,6 @@
+# this file contains all explanations of information buttons of the website
+# all information details are given trilingual in german, english and italian
+# for each information button, title, tooltip, paragraphs and close are given
 
 explanations <- list(
   
@@ -35,10 +38,8 @@ explanations <- list(
       ),
       close = "Close"
     )
-    
   ),
-  
-  
+    
   settings = list(
     
     de = list(
@@ -52,7 +53,6 @@ explanations <- list(
       ),
       close = "Schließen"
     ),
-    
     
     it = list(
       title = "Impostazioni",
@@ -76,10 +76,8 @@ explanations <- list(
         "Only the currently measured temperatures and the 6-day weather forecast are adjusted to the selected location."
       ),
       close = "Close"
-    )
-    
+    ) 
   ),
-  
   
   dataselecter = list(
     
@@ -92,7 +90,6 @@ explanations <- list(
       ),
       close = "Schließen"
     ),
-    
     
     it = list(
       title = "Informazioni sulla previsione",
@@ -113,10 +110,7 @@ explanations <- list(
       ),
       close = "Close"
     )
-    
-    
   ),
-  
   
   phenological_stages = list(
     
@@ -130,7 +124,6 @@ explanations <- list(
         ),
       close = "Schließen"
     ),
-    
     
     it = list(
       title = "Stadi fenologici",
@@ -153,9 +146,7 @@ explanations <- list(
       ),
       close = "Close"
     )
-    
   ),
-  
   
   full_bloom = list(
     de = list(
@@ -167,7 +158,6 @@ explanations <- list(
       ),
       close = "Schließen"
     ),
-    
     
     it = list(
       title = "Previsione della piena fioritura",
@@ -188,9 +178,7 @@ explanations <- list(
       ),
       close = "Close"
     )
-    
   ),
-  
   
   temperature_plot = list(
     
@@ -229,9 +217,7 @@ explanations <- list(
       ),
       close = "Close"
     )
-    
   ),
-  
   
   percentiles = list(
     
@@ -247,8 +233,7 @@ explanations <- list(
         "Wichtig: Auch ein Vorhersageintervall von 0 bis 100 garantiert keine korrekte Vorhersage der phänologischen Entwicklungsstadien. Prognosefehler und außergewöhnliche Wetterverläufe können weiterhin zu Abweichungen führen." 
       ),
       close = "Schließen"
-    ),
-    
+    ), 
     
     it = list(
       title = "Intervallo di previsione",
@@ -276,10 +261,6 @@ explanations <- list(
         "Important: Even a prediction interval from the 0th to the 100th percentile does not guarantee an accurate forecast of the phenological development stages. Forecast errors and unusual weather patterns can still lead to deviations."
       ),
       close = "Close"
-    )
-    
-    
+    ) 
   )
-  
 )
-
