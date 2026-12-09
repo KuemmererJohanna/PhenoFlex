@@ -3,17 +3,13 @@ This project applies the PhenoFlex model to phenological data of Golden Deliciou
 
 The aim is not only the application of the Model for past years, but the forecast of reliable temperature data for the current year to actually predict future bloom dates.Moreover, by using the latest knowledge about the phenology of fruit trees, the phenological states between bud burst and beginning of harvest are predicted by using the Growing Degree Hours(GDH).
 
-The publicly available temperature and phenological data of the Research Center Laimburg can be retrieved by an API and the forecast can therefore be updated automatically. The provided Code can be used to extend and adapt for different locations as well as variaties. 
+The publicly available temperature and phenological data of the Research Center Laimburg can be retrieved by an API and the forecast can therefore be updated automatically. The provided code is extended and adapted by different locations as well as variaties. 
 
 ## Description
-The repository contains a workflow to update the database temperature data with the latest measurements with an API. Moreover, the weather forecast with three different approach is available. And the bloom prediction based on this temperature prediction. 
-Two diagramms are available, containing general information about the used data and the temperature profile of the current year in comparison to the yearly average.
-Additionally, the prediction of all phenological states of the Golden Delicious can be found in this workflow. 
+The repository contains a workflow to update the database temperature data with the latest measurements through an API. With the available temperature data, the prediction of apple states is made. One approach aims to predict Bud Break and to predict further phenological stages with the Growing Degree Hours. The other approach predicts Full Bloom directly, which is supposed to be more precise. 
+An temperature diagram is displaying, the measured daily min and max values. Then a 6 days local weather forcast is added, followed by an forcast made by an historical average. With temperature percentiles the forcast can be adapted manually. So, the underlying confidence interval can be manually chosen. 
 
-Additionally information how the underlying database structure can be processed to use it for model training and data interpolation is provided. 
-
-1. Website: Use the forecast of the website [websiteLinkEinfügen] to retrieve the latest prediction of the Golden Delicious apple in Laimburg.
-2. Download: Copy the repository and run it locally. It can be extended, modified and adapated to different varieties and locations. 
+1. Website: Use the forecast of the website [[websiteLinkEinfügen](https://jkmmerer-phenoflex.share.connect.posit.cloud/)] 
 
 ## Getting Started
 
@@ -28,8 +24,6 @@ I've run the project on the
 The following libraries and packages are used inside the project:
 - * [awesome-readme](https://github.com/matiassingers/awesome-readme)
 
-### Installing
-Download the complete repository to run the shiny app locally. Therefore, R needs to be installed. A suitable database has to be called for the project to work. Look at the following picture to understand the required database structure. 
 
 ### Executing program
 
