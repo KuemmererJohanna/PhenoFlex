@@ -20,6 +20,23 @@ source("R/import_api_temperature.R")
 ui <- page_fillable(
   includeCSS("www/styles.css"),
   
+  # Loading overlay
+  div(
+    id = "loading_overlay",
+    class = "loading-overlay",
+    
+    div(
+      class = "loading-content",
+      
+      img(
+        src = "loading.gif",
+        class = "loading-gif"
+      ),
+      
+      h4("Loading diagrams...")
+    )
+  ),
+  
   div(
     class = "app-header",
     
@@ -221,7 +238,47 @@ ui <- page_fillable(
         )
       ),
     )
-  )
+  ),
+  
+  
+  tags$script(HTML("
+  var plotLoading = false;
+
+  // Show the overlay when the plot is invalidated
+  $(document).on('shiny:outputinvalidated', function(event) {
+    if (event.name === 'temperature_plot') {
+      plotLoading = true;
+
+      $('#loading_overlay')
+        .stop(true, true)
+        .css('display', 'flex');
+    }
+  });
+
+  // Hide the overlay when the plot receives its new value
+  $(document).on('shiny:value', function(event) {
+    if (event.name === 'temperature_plot' && plotLoading) {
+      plotLoading = false;
+
+      $('#loading_overlay')
+        .stop(true, true)
+        .fadeOut(300);
+    }
+  });
+
+  // Hide the overlay if an error occurs
+  $(document).on('shiny:error', function(event) {
+    if (event.name === 'temperature_plot') {
+      plotLoading = false;
+
+      $('#loading_overlay')
+        .stop(true, true)
+        .fadeOut(300);
+    }
+  });
+"))
+  
+  
 )
 
 

@@ -1067,7 +1067,6 @@ server <- function(input, output, session) {
     
   })
   
-  
   output$temperature_data_debug <- renderPrint({
     dat <- bloom_temperature_data()
     
@@ -1080,9 +1079,5 @@ server <- function(input, output, session) {
     cat("\nFirst six rows:\n")
     print(utils::head(dat))
   })
-  
-  
- 
-  
   
 }

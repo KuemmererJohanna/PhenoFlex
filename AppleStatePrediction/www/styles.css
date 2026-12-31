@@ -451,3 +451,73 @@ body {
 #setting_language .radio-inline:hover {
   border-color: #2583C5;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+LOADING SCREEN
+*/
+
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  z-index: 9999;
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.loading-gif {
+  width: 150px;
+  height: auto;
+}
+
+.loading-overlay h4 {
+  color: #333;
+  font-size: 20px;
+}
