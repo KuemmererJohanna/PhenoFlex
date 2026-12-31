@@ -1,3 +1,6 @@
+# translations of all headers and descriptions of the website
+# available in english, german and italian
+
 interface_text <- list(
   
   app_title = list(
@@ -48,61 +51,60 @@ interface_text <- list(
     it = "e"
   ),
 
+  app_title = list(
+    de = "Apfel-Phänologie",
+    en = "Apple Phenology",
+    it = "Fenologia del melo"
+  ),
     
-    app_title = list(
-      de = "Apfel-Phänologie",
-      en = "Apple Phenology",
-      it = "Fenologia del melo"
-    ),
-    
-    confidence_interval = list(
-      de = "Konfidenzintervall",
-      en = "Confidence Interval",
-      it = "Intervallo di confidenza"
-    ),
-    
-    settings_title = list(
-      de = "Einstellungen",
-      en = "Settings",
-      it = "Impostazioni"
-    ),
-    
-    settings_location = list(
-      de = "Temperaturstandort",
-      en = "Temperature location",
-      it = "Località della temperatura"
-    ),
-    
-    settings_variety = list(
-      de = "Apfelsorte",
-      en = "Apple variety",
-      it = "Varietà di mela"
-    ),
-    
-    settings_cancel = list(
-      de = "Abbrechen",
-      en = "Cancel",
-      it = "Annulla"
-    ),
-    
-    settings_save = list(
-      de = "Speichern",
-      en = "Save",
-      it = "Salva"
-    ),
+  confidence_interval = list(
+    de = "Konfidenzintervall",
+    en = "Confidence Interval",
+    it = "Intervallo di confidenza"
+  ),
   
-    app_title_prefix = list(
-      de = "Phänologie von",
-      en = "Phenology of",
-      it = "Fenologia di"
-    ),
-    
-    app_title_middle = list(
-      de = "in",
-      en = "in",
-      it = "a"
-    ),
+  settings_title = list(
+    de = "Einstellungen",
+    en = "Settings",
+    it = "Impostazioni"
+  ),
   
+  settings_location = list(
+    de = "Temperaturstandort",
+    en = "Temperature location",
+    it = "Località della temperatura"
+  ),
+  
+  settings_variety = list(
+    de = "Apfelsorte",
+    en = "Apple variety",
+    it = "Varietà di mela"
+  ),
+  
+  settings_cancel = list(
+    de = "Abbrechen",
+    en = "Cancel",
+    it = "Annulla"
+  ),
+  
+  settings_save = list(
+    de = "Speichern",
+    en = "Save",
+    it = "Salva"
+  ),
+
+  app_title_prefix = list(
+    de = "Phänologie von",
+    en = "Phenology of",
+    it = "Fenologia di"
+  ),
+  
+  app_title_middle = list(
+    de = "in",
+    en = "in",
+    it = "a"
+  ),
+
   temperature_min = list(
     de = "Minimaltemperatur",
     en = "Min Temperature",
@@ -126,7 +128,7 @@ interface_text <- list(
     en = "Cold scenario - maximum",
     it = "Scenario freddo - massimo"
   ),
-  
+
   warm_scenario_min = list(
     de = "Warmes Szenario – Minimum",
     en = "Warm scenario - minimum",
@@ -260,7 +262,7 @@ interface_text <- list(
     en = "Late",
     it = "Tardivo"
   ),
-  
+    
   table_days_until = list(
     de = "Tage bis",
     en = "Days until",
